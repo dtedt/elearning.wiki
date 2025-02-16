@@ -4,7 +4,7 @@ I am using this wiki to chart my journey through educational content and courses
 >
 ## ― Karl Marx, [Capital: A Critique of Political Economy Volume 1](https://www.goodreads.com/work/quotes/26632681)
 
->“To judge a thing that has substance and solid worth is quite easy, to comprehend it is much harder, and to blend judgement and comprehension in a definitive description is the hardest thing of all.”
+># “To judge a thing that has substance and solid worth is quite easy, to comprehend it is much harder, and to blend judgement and comprehension in a definitive description is the hardest thing of all.”
 >
 ## ― Georg Wilhelm Friedrich Hegel, [Phenomenology of Spirit](https://www.goodreads.com/work/quotes/995802)
 
