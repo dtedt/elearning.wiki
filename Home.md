@@ -14,7 +14,7 @@ Therefore, in order to develop my knowledge in an efficient and disciplined way,
 #### Last updated: 02/15/2025
 
 ## Things that I am learning:
-- Project Management (via Google Project Management certification) 
+- [[Project Management]] (via Google Project Management certification) 
 - [[HTML & CSS]] (via Traversy Media)
 - [[Javascript]] (via Traversy Media)
 
