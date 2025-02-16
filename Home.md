@@ -2,7 +2,7 @@ I am using this wiki to chart my journey through educational content and courses
 
 >“There is no royal road to science, and only those who do not dread the fatiguing climb of its steep paths have a chance of gaining its luminous summits.”
 >
-    ― Karl Marx, [Capital: A Critique of Political Economy Volume 1](https://www.goodreads.com/work/quotes/26632681)
+― Karl Marx, [Capital: A Critique of Political Economy Volume 1](https://www.goodreads.com/work/quotes/26632681)
 
 >“To judge a thing that has substance and solid worth is quite easy, to comprehend it is much harder, and to blend judgement and comprehension in a definitive description is the hardest thing of all.”
 >
