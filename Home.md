@@ -2,27 +2,27 @@ I am using this wiki to chart my journey through educational content and courses
 
 >“There is no royal road to science, and only those who do not dread the fatiguing climb of its steep paths have a chance of gaining its luminous summits.”
 >
-― Karl Marx, [Capital: A Critique of Political Economy Volume 1](https://www.goodreads.com/work/quotes/26632681)
+## ― Karl Marx, [Capital: A Critique of Political Economy Volume 1](https://www.goodreads.com/work/quotes/26632681)
 
 >“To judge a thing that has substance and solid worth is quite easy, to comprehend it is much harder, and to blend judgement and comprehension in a definitive description is the hardest thing of all.”
 >
-― Georg Wilhelm Friedrich Hegel, [Phenomenology of Spirit](https://www.goodreads.com/work/quotes/995802)
+## ― Georg Wilhelm Friedrich Hegel, [Phenomenology of Spirit](https://www.goodreads.com/work/quotes/995802)
 
 Therefore, in order to develop my knowledge in an efficient and disciplined way, it will be helpful to have my goals laid out in a clear roadmap here.
 
 Last updated: 02/15/2025
 
-Things that I am learning:
+### Things that I am learning:
 - Project Management (via Google Project Management certification) 
 - HTML & CSS (via Traversy Media)
 - Javascript (via Traversy Media)
 
-Things I am reading:
+### Things I am reading:
 - Design Is A Job (Mike Monteiro)
 - Just Enough Research (Erika Hall)
 - The Phenomenology of Spirit (G.W.F. Hegel)
 
-Things that I am building:
+### Things that I am building:
 - dtedt.com (My personal and professional website)
 - Narrative Games (using Inkle)
 - Project Management plans & documentation (for Outpost4)
