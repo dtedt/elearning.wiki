@@ -27,6 +27,6 @@
 - Narrative Games (using Inkle)
 - Project Management plans & documentation (for Outpost4)
 
-There are many more things that I wish to learn and build, but I must pace myself and focus on one thing at a time. I believe that I can study a maximum of three subjects by dedicating about 4-8 hours per week to each of them.
+##### There are many more things that I wish to learn and build, but I must pace myself and focus on one thing at a time. I believe that I can study a maximum of three subjects by dedicating about 4-8 hours per week to each of them.
 
 
