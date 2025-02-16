@@ -1,4 +1,7 @@
 # Javascript
+
+## Lesson Plan
+[Modern Javascript From The Beginning - Traversy Media](https://youtu.be/BI1o2H9z9fo?si=oHQIhJuht4-vvPr4)
 ## [DTEDT.com](https://dtedt.com)
 My personal website could be significantly improved by the presence of dynamic content enabled through Javascript
 
