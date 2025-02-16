@@ -1,4 +1,4 @@
-I am using this wiki to chart my journey through educational content and courses online. I am eager to learn a lot of disciplines, and I have to respect the fact that developing knowledge and skills is a process that takes hard work, repetition, long hours and repetition.
+#### I am using this wiki to chart my journey through educational content and courses online. I am eager to learn a lot of disciplines, and I have to respect the fact that developing knowledge and skills is a process that takes hard work, repetition, long hours and repetition.
 
 ># “There is no royal road to science, and only those who do not dread the fatiguing climb of its steep paths have a chance of gaining its luminous summits.”
 >
