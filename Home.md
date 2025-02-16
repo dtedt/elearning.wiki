@@ -15,7 +15,7 @@ Therefore, in order to develop my knowledge in an efficient and disciplined way,
 
 ## Things that I am learning:
 - Project Management (via Google Project Management certification) 
-- HTML & CSS (via Traversy Media)
+- [[HTML & CSS]] (via Traversy Media)
 - Javascript (via Traversy Media)
 
 ## Things I am reading:
