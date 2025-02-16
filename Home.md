@@ -1,3 +1,4 @@
+# My Roadmap
 ##### I am using this wiki to chart my journey through educational content and courses online. I am eager to learn a lot of disciplines, and I have to respect the fact that developing knowledge and skills is a process that takes hard work, repetition, long hours and repetition.
 
 ># “There is no royal road to science, and only those who do not dread the fatiguing climb of its steep paths have a chance of gaining its luminous summits.”
@@ -12,21 +13,20 @@
 
 #### Last updated: 02/15/2025
 
-### Things that I am learning:
+## Things that I am learning:
 - Project Management (via Google Project Management certification) 
 - HTML & CSS (via Traversy Media)
 - Javascript (via Traversy Media)
 
-### Things I am reading:
+## Things I am reading:
 - Design Is A Job (Mike Monteiro)
 - Just Enough Research (Erika Hall)
 - The Phenomenology of Spirit (G.W.F. Hegel)
 
-### Things that I am building:
+## Things that I am building:
 - dtedt.com (My personal and professional website)
 - Narrative Games (using Inkle)
 - Project Management plans & documentation (for Outpost4)
 
-##### 
 
 
