@@ -8,9 +8,9 @@
 >
 ## ― Georg Wilhelm Friedrich Hegel, [Phenomenology of Spirit](https://www.goodreads.com/work/quotes/995802)
 
-Therefore, in order to develop my knowledge in an efficient and disciplined way, it will be helpful to have my goals laid out in a clear roadmap here.
+##### Therefore, in order to develop my knowledge in an efficient and disciplined way, it will be helpful to have my goals laid out in a clear roadmap here.
 
-Last updated: 02/15/2025
+#### Last updated: 02/15/2025
 
 ### Things that I am learning:
 - Project Management (via Google Project Management certification) 
