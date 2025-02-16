@@ -8,7 +8,7 @@
 >
 ## ― Georg Wilhelm Friedrich Hegel, [Phenomenology of Spirit](https://www.goodreads.com/work/quotes/995802)
 
-##### Therefore, in order to develop my knowledge in an efficient and disciplined way, it will be helpful to have my goals laid out in a clear roadmap here.
+##### Therefore, in order to develop my knowledge in an efficient and disciplined way, it will be helpful to have my goals laid out in a clear roadmap here. There are many more things that I wish to learn and build, but I must pace myself and focus on one thing at a time. I believe that I can study a maximum of three subjects by dedicating about 4-8 hours per week to each of them.
 
 #### Last updated: 02/15/2025
 
@@ -27,6 +27,6 @@
 - Narrative Games (using Inkle)
 - Project Management plans & documentation (for Outpost4)
 
-##### There are many more things that I wish to learn and build, but I must pace myself and focus on one thing at a time. I believe that I can study a maximum of three subjects by dedicating about 4-8 hours per week to each of them.
+##### 
 
 
