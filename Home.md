@@ -28,5 +28,7 @@ Therefore, in order to develop my knowledge in an efficient and disciplined way,
 - Narrative Games (using Inkle)
 - Project Management plans & documentation (for Outpost4)
 
+[Future Goals](Future Goals)
+
 
 
