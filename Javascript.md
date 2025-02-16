@@ -12,5 +12,5 @@ Calculated.life is an organizational app I have planned as my first Javascript p
 This project will start life as a simple webpage and develop into a progressive web application as my skillset expands.
 
 ## Avast (A browser-based game)
-I have started developing a turn-based war game in Javascript. It will be completely rudimentary in terms of graphics, but it is designed as an exercise in the basic elements of Javascript.
+I have started developing a turn-based war game in Javascript. It will be completely rudimentary in terms of graphics, but it is designed as an exercise in the basic elements of Javascript. Based on an early paper prototype of an Outpost4 title (developed in 2023).
 
