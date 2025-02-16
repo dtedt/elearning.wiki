@@ -25,7 +25,7 @@ Therefore, in order to develop my knowledge in an efficient and disciplined way,
 
 ## Things that I am building:
 - dtedt.com (My personal and professional website)
-- Narrative Games (using Inkle)
+- [[Narrative Games]] (using Inkle)
 - Project Management plans & documentation (for Outpost4)
 
 ## [[Future Goals]]
